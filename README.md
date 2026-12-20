@@ -93,3 +93,7 @@ EhBASIC (Lee Davison), eForth (Bill Muench / C. H. Ting e portes), CP/M-68K (Dig
 Lineo, distribuição liberada pela Caldera), Am29F040B e demais datasheets são dos fabricantes.
 Os dumps das ROMs do laser são publicados para preservação e manutenção.
 Uma licença para o código original do projeto ainda será escolhida.
+
+## Licença
+
+Conteúdo original sob **CC BY‑NC 4.0**: uso livre, inclusive em outros projetos, **desde que citada a origem (Tabajara Labs)** e **sem fins comerciais**. Detalhes em [`LICENCA.md`](LICENCA.md); texto legal em `LICENSE`. Material de terceiros mantém as licenças originais.
